@@ -1,0 +1,192 @@
+# ===== SsEnchants 2.0 =====
+# Энчанты можно совмещать на одном предмете (хоть все сразу).
+# Книга накладывается перетаскиванием на предмет в инвентаре (ЛКМ книгой по предмету).
+
+# Миры, где энчанты не работают (раньше был spawnWorld)
+disabled-worlds:
+  - "world_spawn"
+
+# Сколько уровней опыта стоит наложить книгу (0 = бесплатно)
+enchantLevelCost: 0
+
+messages:
+  notFound: "&cЭнчант не был найден"
+  usage: "&e/ssenchants <энчант> <ник> [кол-во] &7| &e/ssenchants list &7| &e/ssenchants reload"
+  noPermission: "&cНет прав."
+  playerNotFound: "&cИгрок не найден."
+  given: "&aВы выдали книгу &f{enchant} &aигроку &f{player}&a."
+  received: "&aВы получили книгу энчанта &f{enchant}&a."
+  applied: "&aЭнчант &f{enchant} &aналожен!"
+  notApplicable: "&cЭтот энчант нельзя наложить на этот предмет."
+  alreadyHas: "&cНа предмете уже есть этот энчант."
+  notEnoughLevels: "&cНужно {cost} уровней опыта."
+  stackedItem: "&cПоложите предмет по одному, не стаком."
+  reloaded: "&aКонфиг перезагружен."
+  stealerKill: "&6Грабитель &7» &fВы получили &6%money%&f монет с игрока!"
+  stealerVictim: "&6Грабитель &7» &fВы потеряли &6%money%&f монет!"
+
+drill:
+  # Бур не работает, если игрок приседает
+  disable-on-sneak: true
+
+woodcutter:
+  max-blocks: 128
+
+lightner:
+  duration: 200        # тиков свечения (20 тиков = 1 сек)
+
+wisdom:
+  multiplier: 2.0      # во сколько раз больше опыта с мобов/игроков
+
+stealer:
+  percent: 50          # % баланса жертвы (нужен Vault + плагин экономики)
+
+autosmelt:
+  # Что переплавлять. Пустой список = всё, что умеет плавить печка.
+  materials:
+    - RAW_IRON
+    - RAW_GOLD
+    - RAW_COPPER
+    - IRON_ORE
+    - DEEPSLATE_IRON_ORE
+    - GOLD_ORE
+    - DEEPSLATE_GOLD_ORE
+    - COPPER_ORE
+    - DEEPSLATE_COPPER_ORE
+    - NETHER_GOLD_ORE
+    - ANCIENT_DEBRIS
+    - SAND
+    - RED_SAND
+
+drill:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Бур (Копает 3x3)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "DIAMOND_PICKAXE"
+    - "IRON_PICKAXE"
+    - "GOLDEN_PICKAXE"
+    - "STONE_PICKAXE"
+    - "WOODEN_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "DIAMOND_SHOVEL"
+    - "IRON_SHOVEL"
+    - "GOLDEN_SHOVEL"
+    - "STONE_SHOVEL"
+    - "WOODEN_SHOVEL"
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+lightner:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Светлячок (Подсвечивает игрока)"
+  items:
+    - "NETHERITE_SWORD"
+    - "DIAMOND_SWORD"
+    - "IRON_SWORD"
+    - "GOLDEN_SWORD"
+    - "STONE_SWORD"
+    - "WOODEN_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+telepathy:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Телепатия (Дроп сразу в инвентарь)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "DIAMOND_PICKAXE"
+    - "IRON_PICKAXE"
+    - "GOLDEN_PICKAXE"
+    - "STONE_PICKAXE"
+    - "WOODEN_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "DIAMOND_SHOVEL"
+    - "IRON_SHOVEL"
+    - "GOLDEN_SHOVEL"
+    - "STONE_SHOVEL"
+    - "WOODEN_SHOVEL"
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+woodcutter:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Лесник (Рубит дерево целиком)"
+  items:
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+wisdom:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Мудрец (Больше опыта)"
+  items:
+    - "NETHERITE_SWORD"
+    - "DIAMOND_SWORD"
+    - "IRON_SWORD"
+    - "GOLDEN_SWORD"
+    - "STONE_SWORD"
+    - "WOODEN_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+stealer:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Грабитель (Крадёт монеты при убийстве)"
+  items:
+    - "NETHERITE_SWORD"
+    - "DIAMOND_SWORD"
+    - "IRON_SWORD"
+    - "GOLDEN_SWORD"
+    - "STONE_SWORD"
+    - "WOODEN_SWORD"
+    - "NETHERITE_AXE"
+    - "DIAMOND_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "STONE_AXE"
+    - "WOODEN_AXE"
+
+autosmelt:
+  name: "&eЧародейская книга"
+  lore:
+    - "&7Автопереплавка (Переплавляет автоматически)"
+  items:
+    - "NETHERITE_PICKAXE"
+    - "DIAMOND_PICKAXE"
+    - "IRON_PICKAXE"
+    - "GOLDEN_PICKAXE"
+    - "STONE_PICKAXE"
+    - "WOODEN_PICKAXE"
+    - "NETHERITE_SHOVEL"
+    - "DIAMOND_SHOVEL"
+    - "IRON_SHOVEL"
+    - "GOLDEN_SHOVEL"
+    - "STONE_SHOVEL"
+    - "WOODEN_SHOVEL"
+
