@@ -1,0 +1,15 @@
+name: SsEnchants
+main: ru.ssenchants.SsEnchants
+version: '${project.version}'
+api-version: '1.21'
+description: Custom enchantments plugin
+softdepend: [Vault]
+commands:
+  ssenchants:
+    description: Выдать книгу энчанта
+    usage: /ssenchants <энчант> <ник> [кол-во]
+    aliases: [sse]
+permissions:
+  ssenchants.admin:
+    description: Админ-права SsEnchants
+    default: op
